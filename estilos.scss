@@ -1,0 +1,25 @@
+$color-principal: #0d6efd;
+$color-secundario: #212529;
+$fuente: Arial, sans-serif;
+$titulo: 2rem;
+
+%boton-base {
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+
+body {
+  font-family: $fuente;
+
+  h1, h2 {
+    color: $color-principal;
+  }
+}
+
+.navbar {
+  background-color: $color-secundario;
+}
+
+.btn-primary {
+  @extend %boton-base;
+}
